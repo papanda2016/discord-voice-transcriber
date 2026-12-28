@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: discord-voice-transcriber
+    runtime: node
+    plan: starter
+    buildCommand: npm ci
+    startCommand: node index.js
+    healthCheckPath: /health
+    maxShutdownDelaySeconds: 30
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: VOICE_CHANNEL_ID
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: GLOSSARY_PATH
+        value: ./glossary.json
+      - key: GLOSSARY_TERMS
+        sync: false

@@ -1,0 +1,22 @@
+{
+  "default": {
+    "summaryLines": "1〜3行",
+    "extractTodos": true,
+    "postToThread": true,
+    "style": "簡潔で実用的"
+  },
+  "channels": {
+    "123456789012345678": {
+      "summaryLines": "箇条書きで3〜5点",
+      "extractTodos": true,
+      "postToThread": true,
+      "style": "開発メモ向け。技術的な決定事項と次の実装タスクを優先"
+    },
+    "987654321098765432": {
+      "summaryLines": "1行",
+      "extractTodos": false,
+      "postToThread": false,
+      "style": "買い物・日常の独り言向け。短く要点を残す"
+    }
+  }
+}

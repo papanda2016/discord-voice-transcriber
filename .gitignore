@@ -1,0 +1,6 @@
+node_modules/
+.env
+logs/
+tmp-logs/
+tmp-glossaries/
+tmp-channel-configs.json

@@ -1,0 +1,29 @@
+{
+  "terms": [
+    {
+      "term": "Discord",
+      "aliases": [
+        "ディスコード"
+      ]
+    },
+    {
+      "term": "Socket.io",
+      "aliases": [
+        "ソケットアイオー"
+      ]
+    },
+    {
+      "term": "Render",
+      "aliases": [
+        "レンダー"
+      ]
+    },
+    {
+      "term": "Gemini",
+      "aliases": [
+        "ジェミニ"
+      ]
+    }
+  ],
+  "notes": "英語のライブラリ名やプロジェクト名はカタカナにせず原語表記を優先する。"
+}
